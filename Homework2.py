@@ -42,7 +42,7 @@ class Car:
 
 
         if self.year <=2000:
-            print("Your Car is nor more under maintainable condition. It needs to go to the scrap yard")
+            print("Your Car is no more under maintainable condition. It needs to go to the scrap yard")
         else:
             print("Your car is in perfect condition")
 
