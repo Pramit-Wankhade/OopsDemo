@@ -1,0 +1,23 @@
+class person:
+   dept="Comp"
+
+   def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+   def getAge(self):
+       return self.age
+
+p1=person("Pramit",20)
+p_name=p1.name
+p_age=p1.age
+p_age=p1.getAge()
+p_dept=p1.dept
+
+print(p1.name)
+print(p1.age)
+
+print("Name = ",p_name)
+print("Age = ",p_age)
+print("Dept = ",p_dept)
+
