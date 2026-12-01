@@ -3,16 +3,16 @@ class calculator:
         self.num1=num1
         self.num2=num2  
 
-    def add(self):
+    def addition(self):
             return self.num1+self.num2
 
-    def subtract(self):
+    def subtraction(self):
             return self.num1-self.num2
 
-    def multiply(self):
+    def multiplication(self):
             return self.num1*self.num2
 
-    def divide(self):
+    def division(self):
             if self.num2==0:
                 return "Division by zero is not allowed"
             else:
@@ -23,7 +23,7 @@ b=int(input("Enter the second number: "))
 c1=calculator(a,b)
 
 
-print("Addition: ",c1.add())
-print("Subtraction: ",c1.subtract())
-print("Multiplication: ",c1.multiply())
-print("Division: ",c1.divide())
+print("Addition: ",c1.addition())
+print("Subtraction: ",c1.subtraction())
+print("Multiplication: ",c1.multiplication())
+print("Division: ",c1.division())
